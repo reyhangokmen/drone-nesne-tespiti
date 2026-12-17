@@ -1,0 +1,6 @@
+__pycache__/
+*.log
+baykar_sistem_loglari.txt
+runs/
+datasets/
+test.mp4
